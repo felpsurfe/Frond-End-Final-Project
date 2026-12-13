@@ -15,7 +15,7 @@ Permitir que utilizadores autenticados submetam o texto de um currículo, escolh
 
 ## Configuração do ambiente (`.env`)
 
-Cria um ficheiro `.env` na raiz do projeto (não incluído no Git) com valores fictícios de exemplo:
+Cria um ficheiro `.env` na raiz do projeto (não incluído no Git) e preenche com tuas próprias credenciais:
 
 ```env
 VITE_FIREBASE_API_KEY=exemplo_firebase_api_key
